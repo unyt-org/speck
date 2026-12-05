@@ -141,6 +141,9 @@
       ]
     }
   },
+  "remote": {
+    "https://raw.githubusercontent.com/unyt-org/datex-specification/refs/heads/main/assets/structures/dxb.json?token": "0fd71d3bf69e9807e78e304d8a5a7d955eed2e98de2cd6645a5e4258b0b3da2f"
+  },
   "workspace": {
     "dependencies": [
       "jsr:@deno/dnt@~0.42.3",

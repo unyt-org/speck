@@ -1,7 +1,10 @@
 import type { StructureDefinition } from "../types.ts";
-import dxbStructureDef from "../examples/dxb.json" with { type: "json" };
 import { parseAndPackStructure } from "../packer.ts";
 import { assertEquals } from "@std/assert/equals";
+
+import dxbStructureDef from "dxb-definition" with {
+    type: "json",
+};
 
 Deno.test("structure", () => {
     const dxb = Deno.readFileSync(new URL("./test-block.dxb", import.meta.url));
