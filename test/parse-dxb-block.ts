@@ -41,11 +41,13 @@ Deno.test("structure", () => {
             encrypted_signature: null,
         },
         block_header: {
-            context_id: 0,
-            section_index: 0,
-            block_number: 43,
+            block_id: {
+             block_number: 43,
+              context_id: 0,
+             section_index: 0,
+           },
             flags_and_timestamp: {
-                block_type: "TraceBack",
+                block_type: "Hello",
                 has_side_effects: true,
                 has_only_data: true,
                 is_end_of_section: true,
@@ -54,6 +56,8 @@ Deno.test("structure", () => {
                 has_represented_by: false,
                 has_iv: false,
                 is_compressed: false,
+                has_skip_after_block: false,
+                is_debug_block: false,
                 is_signature_in_last_subblock: false,
                 creation_timestamp: 0,
             },
@@ -65,7 +69,9 @@ Deno.test("structure", () => {
             flags: { user_agent: "Unknown", has_on_behalf_of: false },
             on_behalf_of: null,
         },
-        body: {},
+        body: {
+            body: []
+        },
     };
     assertEquals(packed, expectedPacked);
 });
